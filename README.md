@@ -21,7 +21,7 @@
 
 📍 Castilla y León, España  
 📣 Blog: https://tecnologiaingenieria.wordpress.com  
-🐦 Twitter/X: https://twitter.com/carloseducacyl  
+🐦 X: https://twitter.com/carloseducacyl  
 
 ---
 
@@ -43,7 +43,7 @@
 
 ---
 
-## 🎬📡 Áreas de divulgación y recursos
+## 📡 Áreas de divulgación y recursos
 
 | Tema | Enlace |
 |------|--------|
