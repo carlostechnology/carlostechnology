@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 ¡Hola! Soy **Carlos Sánchez Barbero**  
+### 👋 ¡Hola! Soy [**Carlos Sánchez Barbero**](https://tecnologiaingenieria.wordpress.com) 
 
 🎥 Educación + Tecnología + IA + Cine + Proyectos de Innovación Educativa 🚀  
 
@@ -68,8 +68,13 @@
 ## 📊 Estadísticas de GitHub *(placeholder)*
 
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=carlostechnology&show_icons=true&theme=tokyonight)
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=carlostechnology&layout=compact&theme=tokyonight)
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=carlostechnology&show_icons=true&theme=default&hide_border=false" height="150" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=carlostechnology&layout=compact&theme=default&hide_border=false" height="150" />
+
+</div>
 
 ---
 
