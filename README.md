@@ -4,8 +4,6 @@
 
 🎥 Educación + Tecnología + IA + Cine + Proyectos de Innovación Educativa 🚀  
 
-![Banner](https://placehold.co/800x200/222/fff?text=GPTs+en+el+Aula+%7C+PIE+FILMA+%7C+CANSAT)
-
 </div>
 
 ## 🛠️ ¿Qué hago?
